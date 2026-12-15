@@ -1,3 +1,5 @@
-Nội dung file mới new branch1
+Nội duxnch1 mainx
 
-Tôi xin update ở branch1
+Tôi xich1 mainx
+
+abc branch 1
