@@ -1,0 +1,3 @@
+Nội dung file mới new branch1
+
+Tôi xin update ở branch1
